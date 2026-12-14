@@ -1,0 +1,3 @@
+﻿Windows file
+first line
+second line
